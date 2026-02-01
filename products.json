@@ -1,0 +1,62 @@
+[
+  {
+    "productId": 1,
+    "productName": "Veg Rolls",
+    "description": "Preferred by Both Vegetarians and Non Vegetarians",
+    "Stock": true
+  },
+  {
+    "productId": 2,
+    "productName": "Chicken Manchuria",
+    "description": "Preferred by Non Vegetarians",
+    "Stock": true
+  },
+  {
+    "productId": 4,
+    "productName": "Paneer Tikka",
+    "description": "Spicy Paneer",
+    "Stock": true
+  },
+  {
+    "productId": 5,
+    "productName": "Egg Fried Rice",
+    "description": "Classic Egg Rice",
+    "Stock": true
+  },
+  {
+    "productId": 6,
+    "productName": "Beef Roast",
+    "description": "Traditional Beef",
+    "Stock": true
+  },
+  {
+    "productId": 7,
+    "productName": "Pasta",
+    "description": "Italian style",
+    "Stock": false
+  },
+  {
+    "productId": 8,
+    "productName": "Samosa",
+    "description": "Evening snack",
+    "Stock": true
+  },
+  {
+    "productId": 9,
+    "productName": "Mutton Curry",
+    "description": "Rich Mutton",
+    "Stock": true
+  },
+  {
+    "productId": 10,
+    "productName": "Juice",
+    "description": "Fresh Fruit Juice",
+    "Stock": true
+  },
+  {
+    "productId": 11,
+    "productName": "Beef Burger",
+    "description": "Juicy patty with cheese",
+    "Stock": true
+  }
+]
